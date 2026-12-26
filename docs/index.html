@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Morgan Wang’s independent machine learning research portfolio, with reproducible experiments and project reports.">
+<title>Morgan Wang | ML Research Portfolio</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap header-inner">
+    <a href="./" class="wordmark">Morgan Wang<span> ML Research</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a><a href="#interests">Research interests</a><a href="#about">About</a>
+      <a class="github" href="https://github.com/hbycwyh2008">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <div>
+      <p class="eyebrow">Independent research portfolio</p>
+      <h1>Machine learning,<br><em>through experiments.</em></h1>
+      <p class="lead">I’m Morgan Wang, a computer science educator developing a research portfolio in machine learning through reproducible experiments, critical evaluation and clear documentation.</p>
+      <a class="primary" href="#projects">Explore research <span aria-hidden="true">↓</span></a>
+    </div>
+    <aside class="approach">
+      <h2>Research approach</h2>
+      <ol>
+        <li><strong>Formulate</strong><span>Define a research question and a testable hypothesis.</span></li>
+        <li><strong>Experiment</strong><span>Compare models under a consistent evaluation design.</span></li>
+        <li><strong>Evaluate</strong><span>Analyze errors, limitations and alternative explanations.</span></li>
+        <li><strong>Reproduce</strong><span>Publish reports, code and evidence together.</span></li>
+      </ol>
+    </aside>
+  </section>
+  <section class="section wrap" id="projects">
+    <div class="section-heading"><div><h2>Research projects</h2><p>Completed independent studies with accessible reports and code.</p></div><span class="count">1 published project</span></div>
+    <div class="project-list">
+    <article class="project" id="bike-sharing">
+      <div class="project-copy">
+        <p class="category">Regression &amp; unsupervised learning</p>
+        <h3><a href="https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/">Predicting daily bike-share demand</a></h3>
+        <p class="summary">A chronological study of daily rental demand: compare linear, regularized and nonlinear models, then use PCA and clustering to investigate weather regimes.</p>
+        <div class="metrics"><div><strong>731</strong><span>Daily observations</span></div><div><strong>1,079.5</strong><span>Validation RMSE</span></div><div><strong>1,102.7</strong><span>Benchmark RMSE</span></div></div>
+        <p class="finding"><strong>Key finding.</strong> Linear regression achieved the lowest validation RMSE among the tested models. A more flexible random forest fit training data better but generalized less effectively on the chronological validation split.</p>
+        <ul class="methods" aria-label="Methods"><li>Linear regression</li><li>Ridge</li><li>Random forest</li><li>PCA</li><li>K-means</li></ul>
+        <div class="links"><a class="primary" href="https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/">Explore project <span aria-hidden="true">↗</span></a><a class="secondary" href="https://github.com/hbycwyh2008/Bike-Sharing-ML-Research">Source code <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="project-evidence">
+        <figure><img src="assets/bike-demand-split.png" alt="Daily bike rentals across chronological training, validation and benchmark splits" width="1274" height="492"><figcaption>Daily demand across the three time-ordered partitions. Source: Bike Sharing ML Research.</figcaption></figure>
+        <div class="reports"><h4>Research documents</h4><div class="report-links"><a href="https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/proposal.html">Proposal <span aria-hidden="true">↗</span></a><a href="https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/midterm.html">Midterm <span aria-hidden="true">↗</span></a><a href="https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/final.html">Final report <span aria-hidden="true">↗</span></a><a href="https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/reproduce.html">Reproduce <span aria-hidden="true">↗</span></a></div></div>
+      </div>
+    </article></div>
+  </section>
+  <section class="section interests" id="interests"><div class="wrap">
+    <div class="section-heading"><div><h2>Research interests</h2><p>Future study directions, not completed projects.</p></div></div>
+    <div class="interest-grid">
+      <article><h3>Supervised learning</h3><p>Classification, generalization, regularization, model complexity and error analysis.</p></article>
+      <article><h3>Unsupervised learning</h3><p>High-dimensional structure, clustering, PCA, mixture models and representation learning.</p></article>
+      <article><h3>Deep learning</h3><p>Neural networks, computer vision and the evaluation of learned representations.</p></article>
+    </div>
+  </div></section>
+  <section class="section wrap about" id="about">
+    <div><h2>About</h2><p>My focus is connecting mathematical understanding with practical experimentation in machine learning. This portfolio records independent learning and research practice; it is not a collection of peer-reviewed publications or official university submissions.</p></div>
+    <a class="secondary" href="https://github.com/hbycwyh2008">GitHub profile ↗</a>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>Morgan Wang · ML Research Portfolio</span><a href="https://github.com/hbycwyh2008/ML-Research-Portfolio">Portfolio source ↗</a></div></footer>
+</body>
+</html>

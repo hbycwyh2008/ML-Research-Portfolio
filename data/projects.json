@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "bike-sharing",
+    "title": "Predicting daily bike-share demand",
+    "category": "Regression & unsupervised learning",
+    "summary": "A chronological study of daily rental demand: compare linear, regularized and nonlinear models, then use PCA and clustering to investigate weather regimes.",
+    "finding": "Linear regression achieved the lowest validation RMSE among the tested models. A more flexible random forest fit training data better but generalized less effectively on the chronological validation split.",
+    "image": "assets/bike-demand-split.png",
+    "image_alt": "Daily bike rentals across chronological training, validation and benchmark splits",
+    "image_caption": "Daily demand across the three time-ordered partitions. Source: Bike Sharing ML Research.",
+    "metrics": [
+      {"value":"731","label":"Daily observations"},
+      {"value":"1,079.5","label":"Validation RMSE"},
+      {"value":"1,102.7","label":"Benchmark RMSE"}
+    ],
+    "methods": ["Linear regression", "Ridge", "Random forest", "PCA", "K-means"],
+    "report_url": "https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/",
+    "repository_url": "https://github.com/hbycwyh2008/Bike-Sharing-ML-Research",
+    "milestones": [
+      {"label":"Proposal","url":"https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/proposal.html"},
+      {"label":"Midterm","url":"https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/midterm.html"},
+      {"label":"Final report","url":"https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/final.html"},
+      {"label":"Reproduce","url":"https://hbycwyh2008.github.io/Bike-Sharing-ML-Research/reproduce.html"}
+    ]
+  }
+]
